@@ -1,5 +1,6 @@
 name: Build Onea El Bayadh APK
 # Rebuild requested by repository owner; SDK setup uses current command-line tools.
+# Legacy SDK package 'tools' is intentionally excluded.
 # Explicit package list prevents setup-android from requesting the removed legacy tools package.
 on:
   workflow_dispatch:
