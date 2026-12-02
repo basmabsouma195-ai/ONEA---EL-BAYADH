@@ -31,3 +31,6 @@ The Android APK is built with GitHub Actions using the runner's preinstalled And
 
 
 <!-- Rebuild trigger after SDK licence pipe fix -->
+
+
+<!-- Trigger build after Java/Kotlin target alignment -->
