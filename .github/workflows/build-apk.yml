@@ -1,5 +1,6 @@
 name: Build Onea El Bayadh APK
 # Fresh clean-build pipeline: no android-actions/setup-android legacy tools package.
+# Trigger a clean build from the current main revision.
 
 on:
   workflow_dispatch:
