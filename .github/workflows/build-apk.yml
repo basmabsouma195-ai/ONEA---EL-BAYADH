@@ -1,4 +1,5 @@
 name: Build Onea El Bayadh APK
+# Rebuild requested by repository owner; SDK setup uses current command-line tools.
 on:
   workflow_dispatch:
   push:
