@@ -28,3 +28,6 @@ The Android APK is built with GitHub Actions using the runner's preinstalled And
 
 
 <!-- CI rebuild trigger: 2026-12-02T19:17:03.495Z -->
+
+
+<!-- Rebuild trigger after SDK licence pipe fix -->
