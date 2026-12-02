@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#0d2720"><title>Onea _ El bayadh</title>
+<style>
+:root{--green:#0d392c;--green2:#176044;--gold:#d6ae55;--bg:#f3f5f2;--ink:#18231e;--muted:#758078;--line:#e7ebe6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;padding-bottom:76px}
+header{height:62px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 15px;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:9px}.seal{width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#0d392c,#1c6548);display:grid;place-items:center;color:#f4d98f;font-weight:900;font-size:17px;border:2px solid #d6ae55}.brand strong{font-size:16px;color:var(--green)}.brand small{display:block;color:var(--muted);font-size:10px;margin-top:3px}
+.actions{display:flex;gap:9px}.circle{width:36px;height:36px;border:0;border-radius:50%;background:#f1f4f0;color:var(--green);font-size:17px}
+.tabs{display:flex;background:#fff;border-bottom:1px solid var(--line);padding:0 8px;gap:2px;position:sticky;top:62px;z-index:4}.tab{flex:1;border:0;background:none;padding:14px 4px 12px;color:#7c877f;font-weight:700;font-size:12px;border-bottom:3px solid transparent}.tab.active{color:var(--green);border-color:var(--gold)}
+main{max-width:680px;margin:auto;padding:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:15px;margin-bottom:12px;overflow:hidden;box-shadow:0 2px 8px #10251a08}
+.welcome{padding:17px;background:linear-gradient(130deg,#0d392c,#1b6549);color:white;position:relative}.welcome:after{content:"";position:absolute;width:130px;height:130px;border:1px solid #ffffff20;border-radius:50%;left:-30px;top:-50px}.welcome h2{font-size:19px;margin:0 0 8px}.welcome p{font-size:12px;line-height:1.8;color:#e3eee7;margin:0;max-width:85%}.goldline{height:3px;background:var(--gold);width:50px;margin-top:13px;border-radius:4px}
+.composer{display:flex;align-items:center;gap:10px;padding:13px}.avatar{width:39px;height:39px;border-radius:50%;background:#e6eee8;color:var(--green);display:grid;place-items:center;font-weight:bold;flex-shrink:0}.fakeinput{flex:1;border:1px solid var(--line);background:#f7f8f6;border-radius:24px;padding:11px 14px;color:#8a938c;font-size:12px}
+.post{padding:14px}.posthead{display:flex;align-items:center;gap:9px}.posthead strong{font-size:13px}.posthead small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.post p{font-size:13px;line-height:1.9;margin:13px 0;color:#39443d}.postbanner{height:112px;background:linear-gradient(120deg,#164b37,#327b55);display:grid;place-items:center;color:#f6e4b5;font-size:19px;font-weight:bold;letter-spacing:.5px}.postactions{display:flex;border-top:1px solid var(--line);padding-top:9px;gap:5px}.postactions button{flex:1;background:none;border:0;padding:8px 3px;color:#66736a;font-weight:700;font-size:11px}.postactions button.liked{color:#176044}
+.section-title{font-size:15px;margin:17px 3px 10px;color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.tile{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 10px;text-align:center;min-height:100px}.tile .ico{font-size:24px;margin-bottom:8px}.tile b{font-size:12px;display:block}.tile small{font-size:10px;color:var(--muted);display:block;margin-top:5px}
+.event{padding:13px;display:flex;gap:12px;align-items:center}.date{background:#f4f0e4;color:#76591e;border-radius:11px;padding:9px 11px;text-align:center;min-width:53px}.date b{font-size:19px;display:block}.date small{font-size:10px}.event strong{font-size:13px}.event p{font-size:11px;color:var(--muted);margin:5px 0}
+.bottom{position:fixed;bottom:0;left:0;right:0;height:66px;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:center;z-index:8;padding-bottom:env(safe-area-inset-bottom)}.nav{border:0;background:none;color:#89928b;font-size:10px;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:48px}.nav span{font-size:20px}.nav.active{color:var(--green);font-weight:bold}.nav.active span{color:var(--green)}
+.notice{padding:12px 14px;font-size:11px;color:#66736a;background:#fffdf6;border:1px solid #eee6d1;border-radius:12px;line-height:1.7}
+.page{display:none}.page.active{display:block}
+</style></head>
+<body>
+<header><div class="brand"><div class="seal">O.N.E.A</div><div><strong>Onea _ El bayadh</strong><small>المنظمة الوطنية للطلبة الجزائريين</small></div></div><div class="actions"><button class="circle" aria-label="بحث">⌕</button><button class="circle" aria-label="إشعارات">♧</button></div></header>
+<div class="tabs"><button class="tab active" data-page="home">الرئيسية</button><button class="tab" data-page="events">الفعاليات</button><button class="tab" data-page="services">مهام المنظمة</button></div>
+<main>
+<section id="home" class="page active">
+<div class="card welcome"><h2>مرحبا بكم في فضاء ONEA</h2><p>منصة المنظمة الوطنية للطلبة الجزائريين – ولاية البيض. فضاء للتواصل، الإعلام، النشاطات ومرافقة الطلبة.</p><div class="goldline"></div></div>
+<div class="card composer"><div class="avatar">ط</div><div class="fakeinput">شارك منشورا أو انشغالا طلابيا...</div><span>＋</span></div>
+<h3 class="section-title">آخر المستجدات</h3>
+<article class="card"><div class="post"><div class="posthead"><div class="avatar">ONEA</div><div><strong>المنظمة الوطنية للطلبة الجزائريين</strong><small>المكتب الولائي – البيض · منشور تجريبي</small></div></div><p>مرحبا بكم في الصفحة الرسمية الرقمية للمنظمة. سيتم نشر البيانات، الإعلانات، أخبار النشاطات ومواعيد الفعاليات هنا.</p></div><div class="postbanner">ONEA · EL BAYADH</div><div class="postactions"><button onclick="like(this)">♡ إعجاب</button><button onclick="alert('التعليقات ستكون متاحة عند ربط المنصة بالخادم')">◯ تعليق</button><button onclick="alert('مشاركة')">↗ مشاركة</button></div></article>
+<div class="notice">هذه نسخة أولية للواجهة. النشر والتعليقات والحسابات والإشعارات الحقيقية تحتاج إلى خادم وقاعدة بيانات وربط رسمي.</div>
+</section>
+<section id="events" class="page"><h3 class="section-title">الفعاليات والنشاطات</h3><div class="card event"><div class="date"><b>—</b><small>قريبا</small></div><div><strong>الفعاليات القادمة</strong><p>سيتم عرض اللقاءات والأنشطة الطلابية بعد إضافة بيانات المكتب الولائي.</p></div></div><div class="card event"><div class="date"><b>ONEA</b><small>البيض</small></div><div><strong>أخبار النشاطات</strong><p>مساحة مخصصة لتغطية نشاطات المنظمة وصورها.</p></div></div></section>
+<section id="services" class="page"><h3 class="section-title">فضاءات ومهام المنظمة</h3><div class="grid">
+<div class="tile"><div class="ico">📢</div><b>الإعلام والبيانات</b><small>إعلانات وبلاغات رسمية</small></div><div class="tile"><div class="ico">🎓</div><b>انشغالات الطلبة</b><small>استقبال ومتابعة الانشغالات</small></div><div class="tile"><div class="ico">🤝</div><b>التضامن الطلابي</b><small>مبادرات ومرافقة</small></div><div class="tile"><div class="ico">📅</div><b>النشاطات والفعاليات</b><small>برامج ومواعيد</small></div><div class="tile"><div class="ico">🏛️</div><b>المكاتب والفروع</b><small>فضاء الهياكل التنظيمية</small></div><div class="tile"><div class="ico">📚</div><b>الحياة الجامعية</b><small>معلومات وخدمات طلابية</small></div></div></section>
+</main>
+<nav class="bottom"><button class="nav active" data-page="home"><span>⌂</span>الرئيسية</button><button class="nav" data-page="events"><span>▦</span>الفعاليات</button><button class="nav" data-page="services"><span>☷</span>المهام</button><button class="nav" onclick="alert('سيتم تفعيل الإشعارات لاحقا')"><span>♧</span>الإشعارات</button><button class="nav" onclick="alert('الملف الشخصي قيد التطوير')"><span>◉</span>حسابي</button></nav>
+<script>
+function showPage(id){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page===id));window.scrollTo(0,0)}
+document.querySelectorAll('[data-page]').forEach(x=>x.addEventListener('click',()=>showPage(x.dataset.page)));
+function like(btn){btn.classList.toggle('liked');btn.textContent=btn.classList.contains('liked')?'♥ أعجبني':'♡ إعجاب'}
+</script></body></html>
